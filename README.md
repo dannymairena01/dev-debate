@@ -1,4 +1,4 @@
-# DevDebate 🤖⚖️
+# DevDebate 
 
 **DevDebate** is an AI-powered code review arena where three distinct AI personas—a ruthless Critic, a passionate Defender, and an unbiased Moderator—debate the quality, security, and performance of your code in real-time.
 
